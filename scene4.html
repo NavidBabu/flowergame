@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Scene 4 – Gift Reveal</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: url('https://i.imgur.com/HtIf2Ca.png') center/cover no-repeat;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0.9; }
+}
+
+.petal {
+  position: absolute;
+  top: -100px;
+  width: 40px;
+  height: 40px;
+  background: url('https://i.imgur.com/jMALBzp.png') center/contain no-repeat;
+  animation: fall linear infinite;
+  opacity: 0.9;
+}
+
+/* Generate many petals at random speeds and positions */
+.p1 { left: 5%; animation-duration: 8s; animation-delay: 0s; }
+.p2 { left: 10%; animation-duration: 9s; animation-delay: 1s; }
+.p3 { left: 15%; animation-duration: 7s; animation-delay: 2s; }
+.p4 { left: 20%; animation-duration: 10s; animation-delay: 3s; }
+.p5 { left: 25%; animation-duration: 8s; animation-delay: 4s; }
+.p6 { left: 30%; animation-duration: 9s; animation-delay: 6s; }
+.p7 { left: 35%; animation-duration: 8s; animation-delay: 2s; }
+.p8 { left: 40%; animation-duration: 7s; animation-delay: 5s; }
+.p9 { left: 45%; animation-duration: 8s; animation-delay: 3s; }
+.p10 { left: 50%; animation-duration: 9s; animation-delay: 7s; }
+.p11 { left: 55%; animation-duration: 8s; animation-delay: 5s; }
+.p12 { left: 60%; animation-duration: 10s; animation-delay: 1s; }
+.p13 { left: 65%; animation-duration: 7s; animation-delay: 6s; }
+.p14 { left: 70%; animation-duration: 8s; animation-delay: 4s; }
+.p15 { left: 75%; animation-duration: 9s; animation-delay: 2s; }
+.p16 { left: 80%; animation-duration: 10s; animation-delay: 5s; }
+.p17 { left: 85%; animation-duration: 8s; animation-delay: 1s; }
+.p18 { left: 90%; animation-duration: 9s; animation-delay: 6s; }
+.p19 { left: 95%; animation-duration: 7s; animation-delay: 3s; }
+.p20 { left: 98%; animation-duration: 8s; animation-delay: 0s; }
+</style>
+</head>
+
+<body>
+  <!-- Lots of speedy small sunflowers -->
+  <div class="petal p1"></div>
+  <div class="petal p2"></div>
+  <div class="petal p3"></div>
+  <div class="petal p4"></div>
+  <div class="petal p5"></div>
+  <div class="petal p6"></div>
+  <div class="petal p7"></div>
+  <div class="petal p8"></div>
+  <div class="petal p9"></div>
+  <div class="petal p10"></div>
+  <div class="petal p11"></div>
+  <div class="petal p12"></div>
+  <div class="petal p13"></div>
+  <div class="petal p14"></div>
+  <div class="petal p15"></div>
+  <div class="petal p16"></div>
+  <div class="petal p17"></div>
+  <div class="petal p18"></div>
+  <div class="petal p19"></div>
+  <div class="petal p20"></div>
+</body>
+</html>
